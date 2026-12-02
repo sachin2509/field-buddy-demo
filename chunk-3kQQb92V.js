@@ -1,0 +1,1 @@
+import{$l as y,kl as me}from"./main-ZUQDPUF5.js";function l(i,o=3e4){let n=setInterval(()=>{(typeof document>`u`||document.visibilityState!==`hidden`)&&i()},o);y(me).onDestroy(()=>clearInterval(n))}export{l as t};

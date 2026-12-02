@@ -1,0 +1,1 @@
+import{$l as y,Js as u,Oc as Kn,Ol as le,_ as P}from"./main-ZUQDPUF5.js";function b(c,m=()=>null){let i=y(u),u$1=y(le);return P({params:()=>({t:i.epoch(),d:m()}),stream:()=>Kn(u$1,c)})}export{b as t};
