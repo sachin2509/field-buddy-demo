@@ -1,0 +1,1 @@
+import{Nu as me,nd as y}from"./main-FN6P2OE2.js";function l(i,o=3e4){let n=setInterval(()=>{(typeof document>`u`||document.visibilityState!==`hidden`)&&i()},o);y(me).onDestroy(()=>clearInterval(n))}export{l as t};
