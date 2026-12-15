@@ -1,1 +1,0 @@
-import{Au as le,Hc as u,Jl as Xn,m as P,nd as y}from"./main-FN6P2OE2.js";function b(c,m=()=>null){let i=y(u),u$1=y(le);return P({params:()=>({t:i.epoch(),d:m()}),stream:()=>Xn(u$1,c)})}export{b as t};
